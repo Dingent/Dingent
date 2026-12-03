@@ -1,8 +1,8 @@
 {
   "repository": "Dingent/Dingent",
   "first_recorded_date": "2026-10-31",
-  "last_recorded_date": "2026-11-30",
-  "total_clones": 1363,
+  "last_recorded_date": "2026-12-01",
+  "total_clones": 1389,
   "clones": [
     {
       "timestamp": "2026-10-31T00:00:00Z",
@@ -158,6 +158,11 @@
       "timestamp": "2026-11-30T00:00:00Z",
       "count": 165,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-01T00:00:00Z",
+      "count": 26,
+      "uniques": 18
     }
   ]
 }
