@@ -1,6 +1,6 @@
 # Dingent clone traffic archive
 
-**1,883 archived clones** across 58 recorded UTC dates (2026-10-31 through 2026-12-27).
+**1,896 archived clones** across 59 recorded UTC dates (2026-10-31 through 2026-12-28).
 
 Daily data: [JSON](clones.json) · [CSV](clones.csv) · [Badge](clones.svg).
 
